@@ -1,1 +1,1 @@
-TODO
+Karta eOP obsahuje tzv. “sloty” pro umístění dvojic klíčů a popřípadě jejich certifikátu na kartu. Je-li vygenerována/importována dvojice klíčů, je obsazen vyhovující se slot a v tento okamžik je možné začít pracovat s SDK. Seznam obsazených kontejnerů na kartě je možné získat voláním metody API `getContainerList()`. Struktura kontejneru je definována třídou `ContainerBasic`.
