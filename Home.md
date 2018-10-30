@@ -9,7 +9,7 @@
 Součástí dodávky je i ukázkový projekt, v kterém je znázorněno použití podpisového SDK, společně s připojením ke čtečce.
 
 ## Obsah dokumentace
-1. [Přehled komponent](Přehled-komponent)
+1. [Přehled komponent](Home)
 2. [Wrapper](Wrapper)
     1. [Wrapper iOS](Wrapper---iOS)
     2. [Wrapper Android](Wrapper-Android)
