@@ -1,4 +1,4 @@
-# Přehled komponent
+## Přehled komponent
 
 Řešení pro práci s podpisovým SDK se skládá z následujících částí:
 * Modulu Wrapper, definující rozhraní (Android interface/iOS protocol) pro práci s BLE čtečkami a kartou, a zároveň i jejich stavové hodnoty propagované skrze callback volání (Android listener/iOS delegate). Tento modul neobsahuje konkrétní implementaci, pouze definuje rozhraní pro ostatní moduly.
@@ -8,7 +8,7 @@
 
 Součástí dodávky je i ukázkový projekt, v kterém je znázorněno použití podpisového SDK, společně s připojením ke čtečce.
 
-# Obsah dokumentace
+## Obsah dokumentace
 1. [Přehled komponent](Přehled-komponent)
 2. [Wrapper](Wrapper)
     1. [Wrapper iOS](Wrapper---iOS)
