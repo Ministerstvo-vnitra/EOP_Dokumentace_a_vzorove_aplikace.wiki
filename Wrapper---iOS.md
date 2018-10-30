@@ -6,7 +6,7 @@ Wrapper na komunikaci se čtečkami je pro platformu iOS poskytován prostředni
 Pro integraci těchto podů do projektu postačí v cílové aplikaci inicializovat cocoapods pomocí pod init a pak do odpovídajícího Podfile vložit tyto řádky:
 ```
 source 'https://github.com/CocoaPods/Specs.git'
-source 'https://github.com/monetplus/EOP_iOS_Podspecs.git'
+source 'https://github.com/Ministerstvo-vnitra/EOP_iOS_podspecs.git'
 
 target <target_závislý_na_komunikaci_s_čtečkami> do     
 pod ‘ReaderConnectionWrapper' 
