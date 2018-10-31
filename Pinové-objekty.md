@@ -3,4 +3,4 @@ Podpisový applet na kartě eOP definuje tři typy PINových objektů. První dv
 * PUK
 * QPIN
 
-Informace o PINovém objektu jsou uloženy ve třídě `PinInfoBasic` a lze je získat voláním metody API `getPinInfo(VerifyCodes pinReference)`. Jejich součástí je např. minimální a maximální podporovaná délka PINu, počet možných pokusů o verifikaci před zablokováním PINového objektu, informace o tom, zdali je možné změnit PIN, odblokovat jej či ustanovit nad ním session PIN.
+Informace o PINovém objektu jsou uloženy ve třídě `PinInfoBasic` a lze je získat voláním metody API `getPinInfo(VerifyCodes pinReference)`. Jejich součástí je např. minimální a maximální podporovaná délka PINu, počet možných pokusů o verifikaci před zablokováním PINového objektu, informace o tom, zda-li je možné změnit PIN, odblokovat jej či ustanovit nad ním session PIN.
