@@ -1,7 +1,7 @@
 # Integrace
-Implementace protokolů ze sekce [Wrapper iOS](Wrapper---iOS) je poskytována pro tři druhy čteček (ACS, Feitian, Gemalto) formou tří podů. Pro každou čtečku je k dispozici Service který implementuje `SpecificReaderConnectionServiceProtocol` (tedy i `ReaderConnectionServiceProtocol`) a také `Manufactured`. Tyto services (dále jen služba) jsou `ACSConnectionService`, `FeitianConnectionService` a `GemaltoConnectionService` přičem mají jednotné chování.
+Implementace protokolů ze sekce [Wrapper iOS](Wrapper---iOS) je poskytována pro tři druhy čteček (ACS, Feitian, Gemalto) formou tří podů. Pro každou čtečku je k dispozici Service, který implementuje `SpecificReaderConnectionServiceProtocol` (tedy i `ReaderConnectionServiceProtocol`) a také `Manufactured`. Tyto services (dále jen služba) jsou `ACSConnectionService`, `FeitianConnectionService` a `GemaltoConnectionService` přičem mají jednotné chování.
 
-Pro integraci těchto podů do projektu postačí v cílové aplikaci inicializovat cocoapods pomocí `pod init` a pak do odpovídajícího `Podfile` vložit tyto řádky:
+Pro integraci těchto podů do projektu postačí v cílové aplikaci inicializovat cocoapods pomocí `pod init` a následně do odpovídajícího `Podfile` vložit tyto řádky:
 
 ```
 source 'https://github.com/CocoaPods/Specs.git'
@@ -72,7 +72,7 @@ extension ViewController: ReaderConnectionServiceDelegate {
 ```
 
 ## Popis integrace GemaltoReader
-Hlavní důvod proč má integrace podu `GemaltoReader` v této dokumentaci vlastní sekci je kvůli konstruktoru třídy `GemaltoConnectionService`. Tato třída vyžaduje naproti ostatním službám i parametr `gemaltoApplicationSignature` typu `[UInt8]`. Pro správné fungování SDK od firmy Gemalto (se kterým pracuje tento pod) je totiž nezbytné mít správně 
+Hlavní důvod, proč má integrace podu `GemaltoReader` v této dokumentaci vlastní sekci, je kvůli konstruktoru třídy `GemaltoConnectionService`. Tato třída vyžaduje naproti ostatním službám i parametr `gemaltoApplicationSignature` typu `[UInt8]`. Pro správné fungování SDK od firmy Gemalto (se kterým pracuje tento pod) je totiž nezbytné mít správně 
 nastaven bundle identifier aplikace (dále bundleID), ve které se pod `GemaltoReader` nachází a k tomuto bundleID mít zaobstarán jedinečný klíč. Tento klíč může firma Gemalto poskytnout zájemcům v případě podepsání OEM smlouvy. Více informací ohledně smlouvy se nachází v dodatku A.
 
 Stručně řečeno, jestli ve vaší aplikaci chcete využít i čtečky Gemalto CT 1100, je nutné změnit její bundleID a taky parametr 1gemaltoApplicationSignature1. Nicméně pro případy testování byl od firmy Gemalto poskytnut klíč, který se váže na bundleID 1com.evaluation.idgo1 (tento klíč je v nasledujícím příkladu použit).
@@ -229,7 +229,7 @@ extension CombinedConnectionService: ReaderConnectionServiceDelegate {
 }
 ```
 
-Tedy v implementaci `ViewController`-u, který by měl na starost zobrazování stavu čteček od více služeb se dá `CombinedConnectionService` použít nasledovně.
+Tedy v implementaci `ViewController`-u, který by měl na starost zobrazování stavu čteček od více služeb, se dá `CombinedConnectionService` použít nasledovně.
 ```
 import UIKit
 import ACSReader
