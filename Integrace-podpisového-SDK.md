@@ -13,7 +13,7 @@ implementation group: 'com.madgag.spongycastle', name: 'prov', version: '1.50.0.
 
 # iOS
 Řešení mobilního podpisového SDK pro iOS obsahuje následující komponenty.
-* iOS podpisové SDK, formou cocoapods (včetně závislostí)
+* iOS podpisové SDK (formou cocoapods včetně závislostí)
 * iOS demo aplikace
 
 Podpisové SDK lze snadno přidat do aplikace vložením následujících řádků na začátek souboru Podfile:
@@ -21,5 +21,5 @@ Podpisové SDK lze snadno přidat do aplikace vložením následujících řádk
 source 'https://github.com/CocoaPods/Specs.git'
 source 'https://github.com/Ministerstvo-vnitra/EOP_iOS_podspecs.git'
 ```
-a následně přidat referenci na podpisové SDK vložením následujícího řádku rovněž v Podfile `pod 'APDUSDK'`
+a následně přidat referenci na podpisové SDK vložením následujícího řádku rovněž v Podfile `pod 'APDUSDK'`.
 Pomocí terminálu stačí pak zavolat příkaz `pod update`.
