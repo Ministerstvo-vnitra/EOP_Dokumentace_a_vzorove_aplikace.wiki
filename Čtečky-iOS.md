@@ -19,6 +19,7 @@ target <target_spustitelný_na_simulátorech> do
 # SDK pro čtečky od firmy Gemalto neposkytuje všechny potřebné architektury pro buildy applikace na simulátory. Je tedy nezbytné tento pod z tohoto targetu vynechat.
 # pod 'GemaltoReader' 
 ```
+Použití čteček vyžaduje v integrující aplikaci změnit nastavení `Bitcode enabled` na `NO`.
 
 ## Popis a integrace `ACSReader` a `FeitianReader`
 ```
