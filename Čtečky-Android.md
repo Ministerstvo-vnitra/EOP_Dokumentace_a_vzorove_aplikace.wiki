@@ -1,7 +1,9 @@
-Implementace protokolů ze sekce [Wrapper Android](Wrapper-Android) je poskytována pro tři druhy čteček (ACS, Feitian, Gemalto) formou tří androidích aar knihoven. Knihovny jsou dostupné na projektovém git a nebo pomocí jcenter repozitáře. Knihovny můžete přidat do aplikace vloženém do dependencies bloku `build.gradle` souboru následující závislosti:
+Implementace protokolů ze sekce [Wrapper Android](Wrapper-Android) je poskytována pro tři druhy čteček (ACS, Feitian, Gemalto) formou tří androidích aar knihoven. Knihovny jsou dostupné na projektovém git. Knihovny můžete přidat do aplikace vloženém do dependencies bloku `build.gradle` souboru následující závislosti:
 
 ```
-TODO
+implementation(name: 'BLE-wrapper-v1.0-release', ext: 'aar')
+implementation(name: 'ACS-v1.0-release', ext: 'aar')
+implementation(name: 'Feitian-v1.0-release', ext: 'aar')
 ```
 # Integrace
 Párovací API lze inicializovat pro čtečky následujícím způsobem:
