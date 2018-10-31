@@ -25,7 +25,7 @@ Rozhraní definující metody pro vyhledávání spárovaných čteček a pro p�
 * `startScanningForPairedDevice(@NonNull OnPairedReaderFoundListener listener)` - metoda sloužící k zahájení procesu vyhledávání spárovaných čteček. Nalezené čtečky jsou vraceny skrze `OnPairedReaderFoundListener` obsahující callback metody `onEnableBluetoothAdapter()`, která je navrácena není-li zapnuté bluetooth a `onPairedReaderFound(Reader device)` vracející nalezené spárované čtečky v okolí.
 * `stopScanningForPairedDevice()` - metoda sloužící k zastavení procesu vyhledávání.
 * `connectReader(@NonNull Reader reader, @NonNull ReaderStatusListener readerStatus)` - metoda zastaví vyhledávání a pokusí se připojit ke zvolené čtečce, informace o úspěšném připojení či chybě jsou propagovány skrze `ReaderStatusListener`, který je popsán níže. 
-* `getReader()` - metoda sloužící k získání instance připojené čtečky. Pokud není connect úspěšný, vrací `null`. Tato metoda je deprecated.
+* `getReader()` - metoda sloužící k získání instance připojené čtečky. Pokud není connect úspěšný, vrací `null`. Tato metoda je zastaralá (z angl. deprecated).
 * `getAvailableReaderList()` - metoda sloužící k získání seznamu nalezených čteček metodou `startScanningForPairedDevice()`, list nalezených je při každém spuštění vynulován.
 * `getPairedDevices()` - metoda sloužící k získání seznamu spárovaných zařízení.
 * `release()` sloužící k uvolnění zdrojů potřebných pro vyhledávání a připojení k čtečkám a zároveň i odpojení čtečky (pokud je aktivní).
