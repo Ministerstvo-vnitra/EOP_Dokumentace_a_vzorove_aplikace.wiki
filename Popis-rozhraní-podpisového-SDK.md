@@ -34,10 +34,10 @@ Tato metoda slouží k verifikaci pomocí session PINu. Společně se session PI
 Jedná se o inverzní operaci k metodě verify. Metoda odhlásí uživatele u specifického PINového objektu.
 
 ## `isVerified`
-Metoda sloužící ke zjištění, zdali je uživatel autentizován specifikovaným PINovým objektem.
+Metoda sloužící ke zjištění, zda-li je uživatel autentizován specifikovaným PINovým objektem.
 
 ## `getPinInfo`
 Metoda sloužící ke zjištění podrobných informací o PINovém objektu. Více informací v [Pinové objekty](Pinové-objekty).
 
 ## `signData`
-Tato metoda podepíše data reprezentovaná jako pole bytů privátním klíčem patřícím k danému kontejneru. Během metody musí být ustavena vzájemná autentizace a příkazy jsou následně posílány pomocí Secure Messanging. Před podpisem se musí uživatel autentizovat. Metoda zjistí, zdali je uživatel již přihlášen potřebným PIN objektem a v případě úspěchu pokračuje v podpisu. V opačném případě je uživatel vyzván k přihlášení potřebným PINovým objektem. Po úspěšné verifikaci je možné díky callbacku pokračovat v podpisové operaci. Není-li uživatel přihlášen, a přesto je skrze callback vyžadováno pokračování operace, metoda končí s chybovým status word. K podpisu je použit jeden z algoritmů definovaných v [Podpisová schémata](Podpisová-schémata). Algoritmus musí být předem specifikován.
+Tato metoda podepíše data reprezentovaná jako pole bytů privátním klíčem patřícím k danému kontejneru. Během metody musí být ustavena vzájemná autentizace a příkazy jsou následně posílány pomocí Secure Messanging. Před podpisem se musí uživatel autentizovat. Metoda zjistí, zda-li je uživatel již přihlášen potřebným PIN objektem a v případě úspěchu pokračuje v podpisu. V opačném případě je uživatel vyzván k přihlášení potřebným PINovým objektem. Po úspěšné verifikaci je možné díky callbacku pokračovat v podpisové operaci. Není-li uživatel přihlášen, a přesto je skrze callback vyžadováno pokračování operace, metoda končí s chybovým status word. K podpisu je použit jeden z algoritmů definovaných v [Podpisová schémata](Podpisová-schémata). Algoritmus musí být předem specifikován.
