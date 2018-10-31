@@ -18,7 +18,7 @@ Rozhraní definující párování s čtečkou. Rozhraní definuje následujíc�
 * `changeDeviceName(@NonNull Reader reader, @NonNull String newName)` - metoda sloužící k nastavení přezdívky (nickname) čtečky.
 * `finalizePairing()` - metoda sloužící k uvolnění zdrojů potřebných pro párovací proces.
 
-Inicializace je závislá od konkrétní čtečky, popsáno v kapitole [Čtečky](Čtečky-Android).
+Inicializace je závislá od konkrétní čtečky (popsáno v kapitole [Čtečky](Čtečky-Android)).
 
 ## Popis rozhraní `ReaderConnectionManager`
 Rozhraní definující metody pro vyhledávání spárovaných čteček a pro připojení ke konkrétní nalezené čtečce. Pro integraci do aplikace je potřeba použít následující metody:
@@ -30,13 +30,13 @@ Rozhraní definující metody pro vyhledávání spárovaných čteček a pro p�
 * `getPairedDevices()` - metoda sloužící k získání seznamu spárovaných zařízení.
 * `release()` sloužící k uvolnění zdrojů potřebných pro vyhledávání a připojení k čtečkám a zároveň i odpojení čtečky (pokud je aktivní).
 
-Inicializace je závislá od konkrétní čtečky, popsáno v kapitole [Čtečky](Čtečky-Android).
+Inicializace je závislá od konkrétní čtečky (popsáno v kapitole [Čtečky](Čtečky-Android)).
 
 ### Popis rozhraní ReaderStatusListener
 Listener definující stav připojení čtečky a karty. Listener obsahuje následující callback metody:
 * `onReaderConnected(@NonNull CardReader readerInstance)` - metoda signalizuje úspěšné připojení k zařízení, instance `CardReader` umožňuje volat metody čtečky. 
 * `onReaderNotFound()` - metoda signalizuje, že skenování neproběhlo úspěšně. Čtečka nebyla nalezena nebo se k ní nedalo připojit.
-* `onReaderDisconnected(@NonNull Reader reader)` - metoda signalizuje odpojení čtečky, v tento moment by se měla vynulovat instance získána v `onReaderConnected` (funkcionalita čtečky již není dostupná).
+* `onReaderDisconnected(@NonNull Reader reader)` - metoda signalizuje odpojení čtečky. V tento moment by se měla vynulovat instance získána v `onReaderConnected` (funkcionalita čtečky již není dostupná).
 * `onCardInserted()` - metoda signalizuje vložení karty do čtečky. V tento okamžik je možné volat metody týkající se zasílání Apdu příkazů na kartu. 
 * `onCardRemoved()` - metoda signalizuje vyjmutí karty ze čtečky. V tento okamžik by se mělo zastavit zasílání APDU příkazů na kartu, jelikož není dostupná. 
 * `onCardUnknownState()` - metoda signalizuje vložení neznámého objektu do čtečky. Karta nebyla rozpoznána.
